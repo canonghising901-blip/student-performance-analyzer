@@ -8,3 +8,5 @@ A NumPy project that analyzes student performance.
 - Grades
 - Report cards
 - Subject analytics
+
+## creenshots
