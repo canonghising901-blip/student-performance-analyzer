@@ -9,4 +9,5 @@ A NumPy project that analyzes student performance.
 - Report cards
 - Subject analytics
 
-## creenshots
+## Screenshots
+![Student Report](screenshots/report-card.png)
